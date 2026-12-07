@@ -1,6 +1,6 @@
 import cv2
 
-image = cv2.imread("Image.jpeg")
+image = cv2.imread("image.jpeg")
 
 if image is None:
     print("Image not found...")
